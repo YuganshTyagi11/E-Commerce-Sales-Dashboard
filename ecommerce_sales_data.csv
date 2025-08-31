@@ -1,0 +1,201 @@
+OrderID,OrderDate,CustomerID,Region,Category,SubCategory,ProductName,Quantity,UnitPrice,Sales
+O0001,2025-04-06,C957,West,Home,Table,Table 522,3,689,2067
+O0002,2025-02-01,C950,West,Home,Chair,Chair 864,3,605,1815
+O0003,2025-07-13,C138,South,Clothing,Jacket,Jacket 695,5,307,1535
+O0004,2025-03-24,C543,South,Electronics,Mobile,Mobile 438,2,108,216
+O0005,2024-11-06,C652,North,Home,Sofa,Sofa 927,4,883,3532
+O0006,2025-04-13,C140,West,Sports,Football,Football 679,3,1107,3321
+O0007,2024-10-29,C630,West,Sports,Yoga Mat,Yoga Mat 334,4,267,1068
+O0008,2024-12-18,C202,North,Sports,Yoga Mat,Yoga Mat 400,1,1897,1897
+O0009,2025-07-07,C300,South,Clothing,Jacket,Jacket 817,2,1286,2572
+O0010,2024-11-29,C178,North,Electronics,Mobile,Mobile 187,5,999,4995
+O0011,2024-12-23,C395,North,Beauty,Perfume,Perfume 616,2,1853,3706
+O0012,2025-08-11,C311,North,Clothing,Jeans,Jeans 118,1,1941,1941
+O0013,2025-01-11,C257,East,Sports,Yoga Mat,Yoga Mat 927,5,1377,6885
+O0014,2025-07-18,C267,North,Sports,Running Shoes,Running Shoes 137,3,1529,4587
+O0015,2024-11-13,C983,East,Home,Lamp,Lamp 499,4,307,1228
+O0016,2024-10-01,C387,West,Electronics,Mobile,Mobile 865,5,1089,5445
+O0017,2025-04-28,C381,East,Home,Table,Table 220,3,1178,3534
+O0018,2025-03-11,C528,East,Home,Chair,Chair 313,2,1061,2122
+O0019,2024-09-24,C203,North,Sports,Tennis Racket,Tennis Racket 324,1,1458,1458
+O0020,2024-12-18,C214,North,Home,Table,Table 197,1,538,538
+O0021,2025-01-12,C968,North,Clothing,Jeans,Jeans 272,3,1105,3315
+O0022,2025-06-06,C831,East,Electronics,Mobile,Mobile 108,5,1118,5590
+O0023,2024-09-04,C287,West,Sports,Running Shoes,Running Shoes 721,3,1755,5265
+O0024,2025-06-28,C590,North,Electronics,Mobile,Mobile 300,1,1213,1213
+O0025,2024-11-19,C967,West,Clothing,Jacket,Jacket 400,1,477,477
+O0026,2025-04-18,C151,East,Beauty,Lipstick,Lipstick 953,4,1041,4164
+O0027,2025-01-11,C954,South,Electronics,Camera,Camera 902,2,1340,2680
+O0028,2024-12-24,C804,South,Home,Chair,Chair 945,5,340,1700
+O0029,2025-04-10,C979,South,Electronics,Headphones,Headphones 621,2,933,1866
+O0030,2025-08-21,C444,North,Sports,Football,Football 439,4,1967,7868
+O0031,2024-10-28,C210,North,Home,Sofa,Sofa 692,4,1234,4936
+O0032,2025-05-13,C461,East,Sports,Yoga Mat,Yoga Mat 281,3,1720,5160
+O0033,2024-09-09,C997,West,Clothing,Jacket,Jacket 812,4,1980,7920
+O0034,2025-07-13,C762,North,Electronics,Laptop,Laptop 284,2,136,272
+O0035,2024-10-04,C216,East,Home,Lamp,Lamp 487,1,1562,1562
+O0036,2025-08-06,C933,West,Home,Table,Table 976,4,986,3944
+O0037,2025-03-02,C828,West,Sports,Running Shoes,Running Shoes 918,3,726,2178
+O0038,2024-10-13,C552,South,Home,Chair,Chair 230,2,1238,2476
+O0039,2025-08-05,C614,North,Home,Chair,Chair 478,3,697,2091
+O0040,2025-07-01,C408,North,Electronics,Laptop,Laptop 155,4,1805,7220
+O0041,2024-12-21,C487,South,Sports,Football,Football 453,5,1403,7015
+O0042,2025-03-01,C100,East,Home,Lamp,Lamp 929,4,1127,4508
+O0043,2025-07-08,C620,North,Home,Table,Table 895,1,743,743
+O0044,2024-11-09,C660,North,Sports,Running Shoes,Running Shoes 900,3,171,513
+O0045,2025-07-31,C170,South,Beauty,Lipstick,Lipstick 738,4,663,2652
+O0046,2024-12-22,C781,North,Home,Table,Table 371,3,1144,3432
+O0047,2025-08-17,C242,West,Clothing,Shoes,Shoes 131,3,1995,5985
+O0048,2024-09-10,C640,East,Sports,Football,Football 872,4,1370,5480
+O0049,2024-11-14,C698,North,Electronics,Headphones,Headphones 990,2,1379,2758
+O0050,2024-11-13,C213,South,Electronics,Laptop,Laptop 106,5,1866,9330
+O0051,2024-12-23,C443,West,Sports,Running Shoes,Running Shoes 420,4,1153,4612
+O0052,2024-11-08,C358,West,Clothing,T-Shirt,T-Shirt 570,3,212,636
+O0053,2025-04-28,C693,West,Beauty,Cream,Cream 902,5,324,1620
+O0054,2025-02-01,C590,South,Electronics,Headphones,Headphones 325,2,1715,3430
+O0055,2025-07-17,C534,East,Electronics,Laptop,Laptop 251,4,1514,6056
+O0056,2025-06-13,C898,East,Clothing,Jeans,Jeans 439,4,1064,4256
+O0057,2025-01-09,C251,South,Beauty,Cream,Cream 591,3,873,2619
+O0058,2025-01-21,C385,North,Clothing,T-Shirt,T-Shirt 683,4,653,2612
+O0059,2025-02-01,C776,South,Clothing,T-Shirt,T-Shirt 815,4,1633,6532
+O0060,2024-11-21,C982,North,Clothing,Jacket,Jacket 413,5,1535,7675
+O0061,2025-06-30,C300,East,Sports,Yoga Mat,Yoga Mat 660,1,365,365
+O0062,2024-11-08,C531,South,Clothing,Jacket,Jacket 517,5,128,640
+O0063,2024-12-21,C179,East,Home,Table,Table 240,3,1056,3168
+O0064,2025-03-05,C202,East,Sports,Yoga Mat,Yoga Mat 549,3,794,2382
+O0065,2025-02-04,C543,East,Beauty,Cream,Cream 354,2,753,1506
+O0066,2025-02-22,C393,East,Home,Chair,Chair 667,1,850,850
+O0067,2024-10-18,C609,South,Clothing,Shoes,Shoes 555,5,944,4720
+O0068,2024-11-30,C870,East,Clothing,Shoes,Shoes 597,3,911,2733
+O0069,2024-10-20,C438,North,Clothing,Jeans,Jeans 859,1,1522,1522
+O0070,2024-12-30,C557,South,Electronics,Laptop,Laptop 119,2,916,1832
+O0071,2025-01-06,C985,North,Home,Sofa,Sofa 984,4,1023,4092
+O0072,2024-09-20,C759,South,Beauty,Lipstick,Lipstick 469,2,705,1410
+O0073,2025-05-19,C260,East,Sports,Running Shoes,Running Shoes 413,4,1668,6672
+O0074,2025-06-25,C903,West,Sports,Running Shoes,Running Shoes 322,5,1321,6605
+O0075,2025-06-01,C824,East,Home,Table,Table 390,5,347,1735
+O0076,2025-04-13,C480,East,Clothing,Jeans,Jeans 283,1,851,851
+O0077,2025-01-04,C729,West,Sports,Yoga Mat,Yoga Mat 848,5,1232,6160
+O0078,2024-09-10,C830,North,Home,Table,Table 530,5,403,2015
+O0079,2025-04-30,C232,East,Sports,Tennis Racket,Tennis Racket 844,2,294,588
+O0080,2024-12-11,C928,West,Sports,Tennis Racket,Tennis Racket 255,4,602,2408
+O0081,2025-08-17,C580,East,Clothing,T-Shirt,T-Shirt 293,5,547,2735
+O0082,2025-06-08,C841,South,Beauty,Lipstick,Lipstick 350,2,1985,3970
+O0083,2025-01-24,C297,West,Clothing,Jeans,Jeans 185,4,354,1416
+O0084,2025-08-04,C976,South,Home,Sofa,Sofa 453,4,707,2828
+O0085,2024-10-08,C289,South,Home,Chair,Chair 906,1,398,398
+O0086,2025-06-27,C151,West,Clothing,Jeans,Jeans 319,4,121,484
+O0087,2024-09-07,C937,East,Clothing,Shoes,Shoes 303,2,395,790
+O0088,2024-10-04,C260,East,Home,Sofa,Sofa 833,2,243,486
+O0089,2025-01-16,C880,North,Beauty,Shampoo,Shampoo 468,4,1752,7008
+O0090,2025-03-05,C907,West,Sports,Tennis Racket,Tennis Racket 880,5,461,2305
+O0091,2024-11-23,C884,East,Home,Lamp,Lamp 635,5,378,1890
+O0092,2025-07-16,C698,East,Clothing,Jeans,Jeans 740,5,280,1400
+O0093,2025-01-29,C579,West,Sports,Yoga Mat,Yoga Mat 662,1,1557,1557
+O0094,2025-05-18,C263,East,Home,Table,Table 478,1,1919,1919
+O0095,2025-01-24,C298,North,Clothing,T-Shirt,T-Shirt 155,3,922,2766
+O0096,2025-01-03,C574,South,Sports,Yoga Mat,Yoga Mat 407,4,122,488
+O0097,2024-12-12,C905,South,Sports,Yoga Mat,Yoga Mat 564,1,603,603
+O0098,2025-02-08,C510,South,Beauty,Cream,Cream 422,1,1925,1925
+O0099,2024-11-19,C782,East,Home,Chair,Chair 424,1,1339,1339
+O0100,2025-07-04,C289,East,Beauty,Shampoo,Shampoo 286,4,1684,6736
+O0101,2025-07-09,C841,West,Beauty,Cream,Cream 696,3,1202,3606
+O0102,2025-04-08,C895,West,Clothing,T-Shirt,T-Shirt 510,2,1854,3708
+O0103,2025-08-07,C908,South,Clothing,Shoes,Shoes 649,3,264,792
+O0104,2025-06-17,C297,South,Beauty,Cream,Cream 531,2,1487,2974
+O0105,2025-04-18,C339,East,Home,Table,Table 124,1,1630,1630
+O0106,2025-07-19,C782,South,Home,Table,Table 758,2,270,540
+O0107,2025-02-21,C195,South,Clothing,T-Shirt,T-Shirt 497,2,463,926
+O0108,2024-12-07,C162,South,Electronics,Camera,Camera 641,5,104,520
+O0109,2024-10-25,C354,West,Beauty,Shampoo,Shampoo 800,5,991,4955
+O0110,2024-11-25,C327,East,Beauty,Lipstick,Lipstick 911,4,756,3024
+O0111,2024-12-15,C491,South,Beauty,Cream,Cream 154,4,1268,5072
+O0112,2025-06-05,C112,South,Clothing,Shoes,Shoes 239,1,1566,1566
+O0113,2025-08-10,C125,East,Beauty,Shampoo,Shampoo 271,1,1686,1686
+O0114,2025-05-30,C538,East,Electronics,Headphones,Headphones 655,1,599,599
+O0115,2024-09-18,C302,East,Electronics,Headphones,Headphones 594,5,780,3900
+O0116,2024-10-26,C412,East,Clothing,T-Shirt,T-Shirt 576,4,230,920
+O0117,2025-03-18,C693,South,Home,Lamp,Lamp 167,1,1021,1021
+O0118,2024-09-08,C326,East,Sports,Yoga Mat,Yoga Mat 887,4,771,3084
+O0119,2025-06-01,C659,East,Sports,Running Shoes,Running Shoes 540,1,1360,1360
+O0120,2024-09-28,C850,North,Electronics,Camera,Camera 548,3,997,2991
+O0121,2024-09-11,C704,North,Home,Chair,Chair 490,5,419,2095
+O0122,2024-09-17,C121,East,Sports,Yoga Mat,Yoga Mat 656,3,969,2907
+O0123,2024-12-23,C511,West,Beauty,Cream,Cream 227,5,396,1980
+O0124,2025-03-24,C220,South,Sports,Running Shoes,Running Shoes 785,1,1402,1402
+O0125,2024-12-16,C994,North,Home,Chair,Chair 911,3,802,2406
+O0126,2025-08-18,C372,South,Sports,Football,Football 692,3,624,1872
+O0127,2025-03-17,C411,South,Beauty,Lipstick,Lipstick 633,2,1815,3630
+O0128,2025-03-01,C923,East,Clothing,Jacket,Jacket 689,1,1858,1858
+O0129,2024-11-27,C218,South,Sports,Running Shoes,Running Shoes 957,4,1470,5880
+O0130,2025-02-12,C841,North,Home,Lamp,Lamp 765,4,423,1692
+O0131,2025-02-03,C580,North,Sports,Running Shoes,Running Shoes 192,1,1609,1609
+O0132,2024-09-19,C359,North,Home,Chair,Chair 366,2,1382,2764
+O0133,2025-03-10,C996,West,Beauty,Perfume,Perfume 663,1,1248,1248
+O0134,2024-09-25,C171,West,Home,Table,Table 116,2,588,1176
+O0135,2025-01-28,C734,West,Sports,Yoga Mat,Yoga Mat 144,4,1852,7408
+O0136,2025-07-26,C652,South,Sports,Tennis Racket,Tennis Racket 781,2,285,570
+O0137,2025-05-14,C738,East,Sports,Tennis Racket,Tennis Racket 439,1,653,653
+O0138,2025-05-12,C313,South,Clothing,Shoes,Shoes 951,5,479,2395
+O0139,2024-10-18,C135,West,Sports,Tennis Racket,Tennis Racket 796,2,1971,3942
+O0140,2025-07-12,C127,South,Home,Table,Table 127,2,1009,2018
+O0141,2025-07-08,C432,North,Electronics,Camera,Camera 507,2,1015,2030
+O0142,2025-01-01,C819,North,Electronics,Laptop,Laptop 148,4,1492,5968
+O0143,2025-02-04,C441,West,Electronics,Mobile,Mobile 250,4,1395,5580
+O0144,2024-12-28,C424,North,Electronics,Laptop,Laptop 555,5,1028,5140
+O0145,2024-11-04,C600,East,Electronics,Laptop,Laptop 499,2,1850,3700
+O0146,2025-03-11,C141,East,Home,Lamp,Lamp 543,3,753,2259
+O0147,2025-04-25,C865,North,Home,Lamp,Lamp 258,3,1926,5778
+O0148,2025-05-07,C250,West,Sports,Tennis Racket,Tennis Racket 770,2,1546,3092
+O0149,2025-06-07,C745,East,Electronics,Headphones,Headphones 989,2,182,364
+O0150,2025-06-23,C723,North,Electronics,Mobile,Mobile 282,5,1012,5060
+O0151,2025-02-21,C498,South,Clothing,Jacket,Jacket 394,4,1433,5732
+O0152,2024-11-06,C844,East,Clothing,Jeans,Jeans 390,5,363,1815
+O0153,2024-10-20,C908,North,Sports,Yoga Mat,Yoga Mat 919,5,1623,8115
+O0154,2025-06-03,C777,South,Clothing,Jacket,Jacket 949,5,1795,8975
+O0155,2025-06-23,C943,East,Clothing,T-Shirt,T-Shirt 235,4,1082,4328
+O0156,2025-01-24,C412,West,Electronics,Headphones,Headphones 264,4,962,3848
+O0157,2025-08-03,C277,South,Home,Sofa,Sofa 950,1,1860,1860
+O0158,2025-01-11,C145,North,Home,Lamp,Lamp 357,2,1616,3232
+O0159,2024-10-19,C855,East,Home,Chair,Chair 654,3,385,1155
+O0160,2024-11-21,C212,West,Clothing,Jacket,Jacket 587,4,1044,4176
+O0161,2024-12-15,C796,South,Clothing,Jeans,Jeans 672,1,597,597
+O0162,2025-07-18,C362,West,Sports,Football,Football 961,3,1836,5508
+O0163,2025-02-03,C590,East,Beauty,Perfume,Perfume 783,4,568,2272
+O0164,2024-10-30,C878,North,Electronics,Laptop,Laptop 776,2,928,1856
+O0165,2024-11-28,C824,West,Clothing,Jacket,Jacket 963,1,1972,1972
+O0166,2024-09-15,C133,South,Beauty,Cream,Cream 939,1,1182,1182
+O0167,2025-01-08,C710,West,Clothing,Shoes,Shoes 816,3,1057,3171
+O0168,2025-08-13,C768,East,Beauty,Lipstick,Lipstick 985,1,1535,1535
+O0169,2025-07-29,C470,South,Clothing,Shoes,Shoes 879,2,1500,3000
+O0170,2025-03-29,C305,North,Electronics,Laptop,Laptop 168,3,614,1842
+O0171,2025-05-25,C437,North,Beauty,Cream,Cream 711,3,235,705
+O0172,2025-08-15,C417,West,Electronics,Laptop,Laptop 693,1,452,452
+O0173,2025-04-03,C632,East,Sports,Tennis Racket,Tennis Racket 723,1,670,670
+O0174,2025-02-17,C486,North,Electronics,Laptop,Laptop 107,5,435,2175
+O0175,2025-01-03,C665,West,Sports,Football,Football 692,3,1684,5052
+O0176,2025-08-17,C959,East,Electronics,Headphones,Headphones 684,5,1200,6000
+O0177,2025-07-06,C142,West,Clothing,Jeans,Jeans 126,4,611,2444
+O0178,2025-08-13,C200,North,Sports,Running Shoes,Running Shoes 904,2,310,620
+O0179,2024-09-01,C122,East,Home,Table,Table 570,1,1579,1579
+O0180,2024-10-30,C507,West,Beauty,Lipstick,Lipstick 540,5,1109,5545
+O0181,2025-08-06,C814,West,Electronics,Camera,Camera 270,3,484,1452
+O0182,2025-02-22,C205,North,Clothing,Jeans,Jeans 618,4,988,3952
+O0183,2024-11-20,C182,East,Home,Lamp,Lamp 278,3,1762,5286
+O0184,2025-08-02,C297,South,Sports,Football,Football 800,1,1660,1660
+O0185,2024-09-26,C825,South,Home,Table,Table 733,5,1794,8970
+O0186,2025-03-10,C562,North,Sports,Yoga Mat,Yoga Mat 434,2,399,798
+O0187,2025-01-24,C859,North,Clothing,Jeans,Jeans 598,3,1681,5043
+O0188,2025-01-15,C728,North,Home,Table,Table 454,5,396,1980
+O0189,2025-03-06,C162,North,Beauty,Lipstick,Lipstick 373,3,824,2472
+O0190,2025-05-10,C182,West,Sports,Tennis Racket,Tennis Racket 525,2,852,1704
+O0191,2024-11-24,C616,North,Beauty,Cream,Cream 185,2,1994,3988
+O0192,2025-07-12,C623,North,Sports,Football,Football 263,2,1395,2790
+O0193,2025-02-17,C430,East,Electronics,Laptop,Laptop 666,3,1388,4164
+O0194,2025-07-08,C839,West,Sports,Yoga Mat,Yoga Mat 589,5,251,1255
+O0195,2025-05-07,C353,North,Clothing,T-Shirt,T-Shirt 351,3,516,1548
+O0196,2024-11-27,C423,North,Sports,Yoga Mat,Yoga Mat 503,4,506,2024
+O0197,2025-07-26,C904,East,Clothing,Jeans,Jeans 998,4,623,2492
+O0198,2025-05-06,C850,West,Beauty,Perfume,Perfume 213,1,1420,1420
+O0199,2025-03-31,C696,East,Sports,Yoga Mat,Yoga Mat 288,1,450,450
+O0200,2025-06-21,C718,South,Electronics,Headphones,Headphones 642,5,1164,5820
